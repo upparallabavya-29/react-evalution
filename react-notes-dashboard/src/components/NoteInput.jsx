@@ -6,7 +6,6 @@ const NoteInput = () => {
     const inputRef = useRef(null);
     const { addNote } = useNotes();
 
-    // Automatically focus the input field when the page loads
     useEffect(() => {
         if (inputRef.current) {
             inputRef.current.focus();

@@ -10,7 +10,6 @@ export const NotesProvider = ({ children }) => {
   
   const [selectedNoteId, setSelectedNoteId] = useState(null);
 
-  // Persist notes to localStorage whenever the notes list changes
   useEffect(() => {
     localStorage.setItem('notes-dashboard-data', JSON.stringify(notes));
   }, [notes]);
